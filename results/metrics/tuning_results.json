@@ -1,0 +1,21 @@
+{
+  "LogisticRegression": {
+    "best_params": {
+      "C": 10
+    },
+    "cv_score": 0.9315044446091001,
+    "auc_base": 0.9348605920767039,
+    "auc_tuned": 0.934831543844252,
+    "delta": -2.904823245186705e-05
+  },
+  "DecisionTree": {
+    "best_params": {
+      "max_depth": 5,
+      "min_samples_split": 10
+    },
+    "cv_score": 0.9325648276856412,
+    "auc_base": 0.896593600777608,
+    "auc_tuned": 0.9328985830360682,
+    "delta": 0.03630498225846024
+  }
+}
